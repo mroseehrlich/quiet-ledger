@@ -1,0 +1,31 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  event_type: MyString
+  actor_type: MyString
+  actor_id: 
+  actor_role: MyString
+  target_type: MyString
+  target_id: 
+  occurred_at: 2026-04-06 10:40:00
+  request_id: MyString
+  ip_address_masked: MyString
+  metadata: 
+  contains_sensitive_context: false
+  redacted_at: 2026-04-06 10:40:00
+  legal_hold: false
+
+two:
+  event_type: MyString
+  actor_type: MyString
+  actor_id: 
+  actor_role: MyString
+  target_type: MyString
+  target_id: 
+  occurred_at: 2026-04-06 10:40:00
+  request_id: MyString
+  ip_address_masked: MyString
+  metadata: 
+  contains_sensitive_context: false
+  redacted_at: 2026-04-06 10:40:00
+  legal_hold: false
